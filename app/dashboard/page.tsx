@@ -1,4 +1,4 @@
-import { LogoutButton } from "@/components/auth-buttons";
+import { LogoutButton } from "@/components/auth/buttons";
 import { createClient } from "@/lib/supabase/server";
 import Link from "next/link";
 import { redirect } from "next/navigation";
