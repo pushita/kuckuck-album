@@ -26,11 +26,24 @@ export default async function DashboardPage() {
           <LogoutButton />
         </div>
 
-        <section className="space-y-2">
+        <section className="space-y-4">
           <h2 className="text-lg font-medium">Next steps</h2>
-          <p className="text-zinc-700">
-            Upload photos, generate layouts, and export your album from here.
-          </p>
+          <p className="text-zinc-700">Upload photos, generate layouts, and export your album from here.</p>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <Link
+              href="/photos/upload"
+              className="inline-flex items-center justify-center rounded-lg bg-zinc-900 px-4 py-2 text-sm font-medium text-white hover:bg-zinc-800"
+            >
+              Upload photos
+            </Link>
+            <Link
+              href="/photos/gallery"
+              className="inline-flex items-center justify-center rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 hover:bg-zinc-50"
+            >
+              View gallery
+            </Link>
+          </div>
         </section>
 
         <Link href="/" className="text-sm text-zinc-600 underline-offset-4 hover:underline">
